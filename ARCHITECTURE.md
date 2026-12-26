@@ -1,5 +1,9 @@
 # Architecture
 
+Purpose: How is the code organised, and why? Read when: adding a module, moving code, or changing where content lives.
+
+Last verified: 2026-12-27.
+
 A static, single page React 19 + TypeScript + Vite + Tailwind CSS 4 site. No backend, database, environment variables, or runtime API calls. The build output (`dist`) is plain static files. Setup and commands are in [README.md](README.md); visual rules are in [DESIGN.md](DESIGN.md).
 
 ## Module map
@@ -69,7 +73,7 @@ Duplicate code in `src` (TS, TSX, CSS, tests included) is blocked by `npm run du
 
 ## Decisions
 
-- **Single package, layered folders.** The site is about 1,800 lines across 30 source files (`npm run dupes`). A monorepo or feature packages would add ceremony without benefit.
+- **Single package, layered folders.** The site is about 1,900 lines across 30 source files (`npm run dupes`). A monorepo or feature packages would add ceremony without benefit.
 - **Navigation defined once.** `TopNav` and `BottomNav` both read `navSections`, which carries a full and a short label. The section eyebrows (`// page n`) are derived from the same order, so reordering sections renumbers them.
 - **One section observer.** `SiteNavigation` calls `useActiveSection` once and passes the result to both navs, which mark the current section with `aria-current="location"`.
 - **Anchors, not scripted scrolling.** Both navs are plain `#id` links. Smooth scrolling and its reduced motion fallback come from CSS, so no JavaScript decides scroll behaviour.
@@ -91,7 +95,7 @@ Duplicate code in `src` (TS, TSX, CSS, tests included) is blocked by `npm run du
 
 ## Known gaps
 
-- Content is kept by hand in sync with external sources (resume, LinkedIn). Nothing checks that the hero figures still match the experience and project text.
+- Content is kept by hand in sync with external sources (resume, LinkedIn). Nothing checks that the hero figures still match the experience and project text. As of 27 December 2026, three of the four `proofPoints` do not: 599 Vitest tests (the Concept Marketing entry says 641), 127K+ migrated rows, and 12 MRI architectures (neither is stated in any entry).
 - No unused CSS detection: neither jscpd nor dependency-cruiser checks for classes no component uses. The October 2026 pass removed all dead rules found by hand.
 
 ## Growth signals for the next pass
@@ -100,4 +104,4 @@ Duplicate code in `src` (TS, TSX, CSS, tests included) is blocked by `npm run du
 - More than one page or deep links: add a router and move to `src/features/<page>` folders.
 - Any logic beyond rendering (filtering, search, forms): add Testing Library on top of the existing Vitest setup, with tests next to the code.
 - Any runtime config (analytics, API keys): add validated `import.meta.env` config in `src/config.ts` and `.env.example`.
-- JS bundle over about 300 kB gzip (currently 79.58 kB): lazy load sections below the fold.
+- JS bundle over about 300 kB gzip (currently 80.48 kB): lazy load sections below the fold.

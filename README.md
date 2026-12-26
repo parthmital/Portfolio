@@ -20,6 +20,7 @@ The site is fully static: there is no backend, database, environment variable, o
 12. [Known limitations](#known-limitations)
 13. [Contributing](#contributing)
 14. [Licence and contact](#licence-and-contact)
+15. [Documentation](#documentation)
 
 ## Quick start
 
@@ -154,7 +155,7 @@ All text shown on the page lives in `src/data`, typed by `src/data/types.ts`:
 | Resume file                             | `public/Parth_Mital_Resume.pdf`                         |
 | Canonical URL or last modified date     | `index.html`, `public/robots.txt`, `public/sitemap.xml` |
 
-Projects, open-source contributions, and experience entries each have a `summary` and a `highlights` list, matching their LinkedIn descriptions: the opening line is the summary and each bullet is a highlight. Section headings and their one-line annotations are written in the section components. Anything placed in these files is shipped to the browser.
+Projects, open-source contributions, and experience entries each have a `summary` and a `highlights` list, matching their LinkedIn descriptions where one exists: the opening line is the summary and each bullet is a highlight, without the bullet marker. Section headings and their one-line annotations are written in the section components. Anything placed in these files is shipped to the browser.
 
 ## Code quality checks
 
@@ -182,21 +183,21 @@ Settings for any static host:
 
 ## Repository metrics
 
-Measured on 23 November 2026 with Node.js v24.15.0 and npm 12.2.2.
+Measured on 27 December 2026 with Node.js v24.15.0 and npm 12.2.3.
 
 | Metric                  | Value                                   | Source                                         |
 | ----------------------- | --------------------------------------- | ---------------------------------------------- |
 | npm scripts             | 11                                      | `package.json`                                 |
 | Direct dependencies     | 7 runtime, 19 dev                       | `package.json`                                 |
 | Page sections           | 7                                       | `src/App.tsx`                                  |
-| Projects                | 5, plus 1 open-source contribution      | `src/data/projects.ts`                         |
+| Projects                | 6, plus 3 open-source contributions     | `src/data/projects.ts`                         |
 | Experience entries      | 2                                       | `src/data/profile.ts`                          |
 | Education entries       | 3                                       | `src/data/profile.ts`                          |
 | Skill groups            | 5 technical, 4 creative                 | `src/data/profile.ts`                          |
-| Source lines in `src`   | 1850 (30 files, tests included)         | `npm run dupes`                                |
+| Source lines in `src`   | 1881 (30 files, tests included)         | `npm run dupes`                                |
 | Duplicated lines        | 0                                       | `npm run dupes`                                |
 | Modules checked by arch | 40, 0 violations                        | `npm run arch`                                 |
-| JS bundle               | 247.55 kB raw, 79.58 kB gzip            | `npm run build`                                |
+| JS bundle               | 249.74 kB raw, 80.48 kB gzip            | `npm run build`                                |
 | CSS bundle              | 27.56 kB raw, 6.43 kB gzip              | `npm run build`                                |
 | Environment variables   | 0                                       | No `import.meta.env` or `process.env` in `src` |
 | Tests                   | 9 in 3 files                            | `npm test`                                     |
@@ -251,3 +252,10 @@ Contact details, as rendered in the Contact section (`src/data/profile.ts`):
 | Email    | `parth.mital.2004@gmail.com`         |
 | GitHub   | `https://github.com/parthmital`      |
 | LinkedIn | `https://linkedin.com/in/parthmital` |
+
+## Documentation
+
+| File                               | Question it answers                 |
+| ---------------------------------- | ----------------------------------- |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | How is the code organised, and why? |
+| [DESIGN.md](DESIGN.md)             | How does the UI look and behave?    |

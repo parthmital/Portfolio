@@ -28,8 +28,7 @@ export function Projects() {
 					Open source
 				</h3>
 				<p className="annotation text-graphite-soft mt-2 mb-5 max-w-2xl">
-					Fixes contributed to projects I use, linked to the merged pull
-					request.
+					Fixes contributed to projects I use, linked to the pull request.
 				</p>
 				<div className="project-grid">
 					{openSourceContributions.map((p, i) => (

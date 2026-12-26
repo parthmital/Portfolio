@@ -72,15 +72,14 @@ export const experience: Experience = [
 		role: "Sole Developer & Maintainer (Contract)",
 		period: "June 2026 to July 2026",
 		summary:
-			"Sole developer for Concept Marketing, a 60+ person HVAC dealership. Migrated its daily-use ERP from a legacy ASP.NET & C# app tied to one office PC to a web app staff use from any device, with no room for error.",
+			"Over 60 people at an HVAC dealership relied on an ERP that worked only while one office PC was switched on.",
 		highlights: [
-			"Rebuilt it in Next.js, Prisma & PostgreSQL on Vercel & Supabase in 2 weeks, company-wide by July 2026",
-			"Migrated 127,264 rows: 31,758 service calls, 2,958 customers, 6,150 machines",
-			"Worked with staff almost daily: fixed legacy bugs, replaced the side tools they relied on with new features, redesigned the UI keeping the familiar layout, added a phone-first technician portal",
-			"Schema refactor: 2,107 signatures from 29.0 MB of PNG to 2.6 MB of SVG, database 107 MB → 75 MB, parity proven over ~4,500 API responses & 75 write steps",
-			"Row-level security, nonce-based CSP, HMAC-SHA256 sessions & Zod validation",
-			"Nightly GPG-encrypted off-site backups & 599 passing Vitest tests in CI",
-			"Sole owner of fixes & features since launch",
+			"Migrated the ASP.NET & C# system to Next.js, TypeScript & PostgreSQL on Vercel & Supabase, so staff can use it from any device. I still handle every fix & request.",
+			"Built dispatch, inventory, vehicle logs, GST billing & a technician portal with on-screen signatures, shaped by near-daily talks with staff.",
+			"Scheduled daily jobs that raise service calls, move expired warranties to maintenance contracts & draft renewal quotations.",
+			"Prevented duplicate contracts during simultaneous approvals & Excel, PDF or Word imports with a PostgreSQL advisory lock.",
+			"Compressed 2,107 signatures from 29.0 MB of PNG to 2.6 MB of SVG, cutting the test database from 107 MB to 75 MB.",
+			"Secured it with deny-by-default routes, row-level security & daily GPG-encrypted backups. Checks include 641 passing Vitest tests, 16 Playwright specs & a replay of 5,589 API responses.",
 		],
 	},
 	{
@@ -88,13 +87,14 @@ export const experience: Experience = [
 		role: "AI Engineer Intern",
 		period: "June 2026 to July 2026",
 		summary:
-			"AI Engineer Intern at IntelGrader, an early-stage startup automating grading of handwritten work. Won the role via its assignment round, then built AI prototypes from answer-sheet capture to study content.",
+			"IntelGrader's graders need legible answer-sheet scans, and its students need questions & lessons.",
 		highlights: [
-			"Android capture app (Kotlin, Jetpack Compose, CameraX, OpenCV) with TFLite page detection & an on-device MobileNetV3 quality gate that triggers retakes: 2.19 MB, 82.5% smaller than Keras",
-			"Sorted 3,946 anonymised pages into submissions by handwriting: ResNet50 + supervised contrastive loss, ARI 0.3719 & NMI 0.7959 on 588 held-out pages",
-			"YOLOv8s crossed-out text detector, cutting OCR token clutter 7.11%",
-			"Parsed a CBSE textbook into 1,033 questions & built a curated 216-question JEE bank from 134 papers",
-			"AWS Bedrock lesson generator with an LLM critic, plus Groq & Kokoro doodle lecture videos",
+			"Built Android page capture into the grading portal with Kotlin & CameraX. It crops, straightens & scores each page on the phone.",
+			"Quantised its MobileNetV3-Small quality model to FP16 TFLite, from 12.51 MB to 2.19 MB, with a test MAE of 0.1187.",
+			"Labelled 100 answer sheets & trained YOLOv8s to mask crossed-out work before OCR (0.2827 mAP@50 on 17 test images). Unclear edits go to manual review.",
+			"Trained ResNet50 embeddings on 3,946 pages to group handwriting. NMI was 0.796 on 588 test pages, but 76 of 79 submissions split, so people still review the groups.",
+			"Converted a 280-page textbook into 1,033 questions, 105 tables & 383 crops with PyMuPDF. Cached OCR for 4,574 exam pages & curated 216 JEE questions with Amazon Bedrock.",
+			"Generated HTML lessons with Bedrock, allowing six tries to pass Playwright & axe. Prototyped a 53.235 s narrated doodle lecture with Groq, Kokoro & FFmpeg.",
 		],
 	},
 ];

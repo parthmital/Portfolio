@@ -1,5 +1,9 @@
 # Design
 
+Purpose: How does the UI look and behave? Read when: changing styles, components, layout, motion, or interface copy.
+
+Last verified: 2026-12-27.
+
 The portfolio is styled as a graphite-on-paper working notebook: each section is a ruled sheet, headings are hand lettered, and annotations read like margin notes. This file describes the design system as it exists in the code. Tokens and classes live in [src/styles.css](src/styles.css); primitives live in [src/components/notebook](src/components/notebook). Keep this file in sync with both.
 
 ## Signature idea
@@ -103,7 +107,7 @@ Section level patterns in `styles.css`:
 - `.notecard`: framed box for projects, experience, and education. The only card style; cards are never nested.
 - `.tag`: rounded pill for skill items, in Kalam.
 - `.hero-stamp`: bordered label rotated -1.4deg, the single tilted element on the page.
-- `.hero-proof`: ruled `<dl>` of four figures from the experience and project text.
+- `.hero-proof`: ruled `<dl>` of the four `proofPoints` figures.
 - `.field-strip`, `.skill-row`, `.education-row`: rows separated by rules instead of boxes.
 
 States in use:
@@ -138,7 +142,7 @@ Lucide React only, at 1.5 stroke (2 for the current item in the mobile nav). Luc
 - Section names match across nav, headings, and anchors: About, Experience (short label "Work"), Projects ("Selected Projects" as heading), Skills, Education, Contact ("Get in touch" as heading).
 - Calls to action name the destination: "See projects", "Get in touch", "Resume". Disclosures name their content and count: "Show 5 highlights", "Hide highlights".
 - Annotations are short first-person margin notes, not marketing copy.
-- Hero figures come from the experience and project text in `src/data`; do not add numbers that are not stated there.
+- Hero figures should come from the experience and project text in `src/data`; do not add numbers that are not stated there. Current mismatches are listed in [ARCHITECTURE.md](ARCHITECTURE.md#known-gaps).
 
 ## Decisions
 
