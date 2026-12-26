@@ -114,7 +114,7 @@ Fonts are loaded from Google Fonts in `index.html`: Inter (400, 500), Architects
     |-- App.test.tsx            Whole-page tests: sections, anchors, link targets, content
     |-- styles.css              Theme tokens, base styles, notebook classes
     |-- data/                   All portfolio content and its types
-    |-- site/navigation.ts      Section anchors, labels, icons, page eyebrows, logo path
+    |-- site/navigation.ts      Section anchors, labels, icons, logo path
     |-- components/layout/      SiteNavigation (skip link), TopNav, BottomNav
     |-- components/sections/    One file per page section, plus ProjectCard
     |-- components/notebook/    Reusable UI primitives, exported from index.ts
@@ -147,7 +147,7 @@ All text shown on the page lives in `src/data`, typed by `src/data/types.ts`:
 | What to change                          | File                                                    |
 | --------------------------------------- | ------------------------------------------------------- |
 | Name, role, tagline, resume path        | `src/data/profile.ts` (`profile`)                       |
-| Hero focus areas and figures            | `src/data/profile.ts` (`focusAreas`, `proofPoints`)     |
+| Hero focus areas                        | `src/data/profile.ts` (`focusAreas`)                    |
 | Email, GitHub, and LinkedIn links       | `src/data/profile.ts` (`contacts`)                      |
 | About paragraphs and notes              | `src/data/profile.ts` (`about`)                         |
 | Experience, education, and skill groups | `src/data/profile.ts`                                   |
@@ -155,7 +155,7 @@ All text shown on the page lives in `src/data`, typed by `src/data/types.ts`:
 | Resume file                             | `public/Parth_Mital_Resume.pdf`                         |
 | Canonical URL or last modified date     | `index.html`, `public/robots.txt`, `public/sitemap.xml` |
 
-Projects, open-source contributions, and experience entries each have a `summary` and a `highlights` list, matching their LinkedIn descriptions where one exists: the opening line is the summary and each bullet is a highlight, without the bullet marker. Section headings and their one-line annotations are written in the section components. Anything placed in these files is shipped to the browser.
+Projects, open-source contributions, and experience entries each have a `summary` and a `highlights` list, matching their LinkedIn descriptions: the opening line is the summary and each bullet is a highlight, without the bullet marker. Section headings and their one-line annotations are written in the section components. Anything placed in these files is shipped to the browser.
 
 ## Code quality checks
 
@@ -190,15 +190,15 @@ Measured on 27 December 2026 with Node.js v24.15.0 and npm 12.2.3.
 | npm scripts             | 11                                      | `package.json`                                 |
 | Direct dependencies     | 7 runtime, 19 dev                       | `package.json`                                 |
 | Page sections           | 7                                       | `src/App.tsx`                                  |
-| Projects                | 6, plus 3 open-source contributions     | `src/data/projects.ts`                         |
+| Projects                | 5, plus 3 open-source contributions     | `src/data/projects.ts`                         |
 | Experience entries      | 2                                       | `src/data/profile.ts`                          |
 | Education entries       | 3                                       | `src/data/profile.ts`                          |
 | Skill groups            | 5 technical, 4 creative                 | `src/data/profile.ts`                          |
-| Source lines in `src`   | 1881 (30 files, tests included)         | `npm run dupes`                                |
+| Source lines in `src`   | 1726 (30 files, tests included)         | `npm run dupes`                                |
 | Duplicated lines        | 0                                       | `npm run dupes`                                |
 | Modules checked by arch | 40, 0 violations                        | `npm run arch`                                 |
-| JS bundle               | 249.74 kB raw, 80.48 kB gzip            | `npm run build`                                |
-| CSS bundle              | 27.56 kB raw, 6.43 kB gzip              | `npm run build`                                |
+| JS bundle               | 247.74 kB raw, 79.77 kB gzip            | `npm run build`                                |
+| CSS bundle              | 26.53 kB raw, 6.26 kB gzip              | `npm run build`                                |
 | Environment variables   | 0                                       | No `import.meta.env` or `process.env` in `src` |
 | Tests                   | 9 in 3 files                            | `npm test`                                     |
 | Test coverage           | Not measured in the current repository. | No coverage provider configured                |

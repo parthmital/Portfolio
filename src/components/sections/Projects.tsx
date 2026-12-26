@@ -1,22 +1,18 @@
 import { openSourceContributions, projects } from "@/data";
 import { PaperSheet, SectionHeading } from "@/components/notebook";
 import { ProjectCard } from "./ProjectCard";
-import { pageEyebrow } from "@/site/navigation";
-
-const pad = (index: number) => String(index + 1).padStart(2, "0");
 
 export function Projects() {
 	return (
 		<PaperSheet id="projects">
 			<SectionHeading
-				eyebrow={pageEyebrow("projects")}
 				title="Selected Projects"
-				annotation="AI, data, and full-stack builds, each linked to its repository."
+				annotation="AI, graphics, and creative tooling builds, each linked to its repository."
 			/>
 
 			<div className="project-grid">
-				{projects.map((p, i) => (
-					<ProjectCard key={p.id} project={p} label={`case ${pad(i)}`} />
+				{projects.map((p) => (
+					<ProjectCard key={p.id} project={p} />
 				))}
 			</div>
 
@@ -28,16 +24,11 @@ export function Projects() {
 					Open source
 				</h3>
 				<p className="annotation text-graphite-soft mt-2 mb-5 max-w-2xl">
-					Fixes contributed to projects I use, linked to the pull request.
+					Work contributed to other projects, each linked to a pull request.
 				</p>
 				<div className="project-grid">
-					{openSourceContributions.map((p, i) => (
-						<ProjectCard
-							key={p.id}
-							project={p}
-							label={`contribution ${pad(i)}`}
-							headingLevel="h4"
-						/>
+					{openSourceContributions.map((p) => (
+						<ProjectCard key={p.id} project={p} headingLevel="h4" />
 					))}
 				</div>
 			</section>

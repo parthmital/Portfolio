@@ -1,15 +1,11 @@
 type Props = {
-	eyebrow: string;
 	title: string;
 	annotation?: string;
 };
 
-export function SectionHeading({ eyebrow, title, annotation }: Props) {
+export function SectionHeading({ title, annotation }: Props) {
 	return (
 		<header className="mb-7">
-			<div className="font-hand text-graphite-soft mb-2 text-base">
-				{eyebrow}
-			</div>
 			<h2 className="font-arch text-graphite pencil-underline inline-block text-3xl md:text-4xl">
 				{title}
 			</h2>

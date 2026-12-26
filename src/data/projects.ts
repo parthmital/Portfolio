@@ -3,7 +3,7 @@ import type { Project } from "./types";
 export const projects: Project[] = [
 	{
 		id: "neuroscan",
-		title: "NeuroScan AI",
+		title: "NeuroScan AI: Brain MRI Analysis",
 		summary:
 			"MRI researchers need to know when a tumour model is wrong or reading the background.",
 		highlights: [
@@ -29,7 +29,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: "neuralss",
-		title: "NeuralSS: Neural Super-Sampling & Frame Generation",
+		title: "NeuralSS: Temporal Super-Resolution & Frame Generation",
 		summary: "Players need sharper, smoother games on any GPU brand.",
 		highlights: [
 			"Upscaled 640x360 to 1080p at 27.67 ms a frame on a T4 with a recurrent PyTorch model, beating bicubic on 27 of 28 real clips.",
@@ -53,20 +53,6 @@ export const projects: Project[] = [
 		github: "https://github.com/parthmital/Blender-AI-Camera-Match",
 	},
 	{
-		id: "laptop-price-pipeline",
-		title: "Laptop Price & Specification Pipeline",
-		summary:
-			"Free prototype for PickPCParts, an Indian price comparison site that updates listings largely by hand, automating laptop prices & specs.",
-		highlights: [
-			"Scrapes 3 stores, then spec-table rules + a local K2 Horizon 3.7B LLM fill a 42-field schema with per-field provenance",
-			"0.9881 field accuracy, 0.020 hallucination rate on 756 labelled cells",
-			"Cross-store matching: precision 1.0, recall 0.857",
-			"SQLite price history & Next.js comparison app",
-			"Costed at ~Rs 25 to 100/month on their server",
-		],
-		github: "https://github.com/parthmital/Laptop-Data-Scraper",
-	},
-	{
 		id: "gta4-texture-pipeline",
 		title: "GTA IV Texture Pipeline",
 		summary:
@@ -84,7 +70,7 @@ export const projects: Project[] = [
 export const openSourceContributions: Project[] = [
 	{
 		id: "uad-ng",
-		title: "Universal Android Debloater (UAD-ng)",
+		title: "Universal Android Debloater Next Generation (UAD-ng)",
 		summary:
 			"People removing preinstalled Android apps need backups that restore the right ones.",
 		highlights: [

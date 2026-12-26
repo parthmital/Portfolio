@@ -1,12 +1,10 @@
 import { profile } from "@/data";
 import { ContactCard, PaperSheet, SectionHeading } from "@/components/notebook";
-import { pageEyebrow } from "@/site/navigation";
 
 export function Contact() {
 	return (
 		<PaperSheet id="contact" variant="alt">
 			<SectionHeading
-				eyebrow={pageEyebrow("contact")}
 				title="Get in touch"
 				annotation="If you find something interesting here, we will probably get along."
 			/>

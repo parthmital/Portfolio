@@ -8,7 +8,7 @@ The portfolio is styled as a graphite-on-paper working notebook: each section is
 
 ## Signature idea
 
-Numbered notebook pages. Every section is a `PaperSheet` with 35px ruled lines, an optional red margin line, and a handwritten eyebrow such as `// page 3`, numbered from the section order in `src/site/navigation.ts`. Projects are labelled `case 01`, open-source contributions `contribution 01` (under an `h3` "Open source" sub-heading at the end of the Projects page, so the mobile nav keeps six items), experience entries `record 01`. This one idea carries the identity; nothing else is decorative.
+Notebook pages. Every section is a `PaperSheet` with 35px ruled lines, an optional red margin line, and a hand lettered heading. Open-source contributions sit under an `h3` "Open source" sub-heading at the end of the Projects page, so the mobile nav keeps six items. This one idea carries the identity; nothing else is decorative.
 
 ## Palette
 
@@ -21,12 +21,12 @@ Strict greyscale in OKLCH (chroma 0). Token names come from the notebook metapho
 | `paper-edge`     | `oklch(0.36)`             | `oklch(0.66)`         | Sheet borders, dividers, rules between rows, nav borders |
 | `graphite`       | `oklch(0.94)`             | `oklch(0.19)`         | Primary text, headings, filled button, text selection    |
 | `graphite-soft`  | `oklch(0.76)`             | `oklch(0.34)`         | Secondary text, annotations                              |
-| `graphite-muted` | `oklch(0.56)`             | `oklch(0.49)`         | Labels, indices, inactive nav, icons at rest             |
-| `ink-blue`       | `oklch(0.70)`             | `oklch(0.45)`         | Focus ring, hero stamp                                   |
+| `graphite-muted` | `oklch(0.56)`             | `oklch(0.49)`         | Labels, inactive nav, icons at rest                      |
+| `ink-blue`       | `oklch(0.70)`             | `oklch(0.45)`         | Focus ring                                               |
 | `ink-red`        | `oklch(0.62)`             | `oklch(0.50)`         | Notebook margin line (58% opacity)                       |
 | `rule-line`      | `oklch(0.25)`             | `oklch(0.82)`         | Ruled lines on sheets                                    |
 | `card`           | `oklch(0.16 / 0.84)`      | `oklch(0.965 / 0.86)` | Notecard and tag fill                                    |
-| `card-edge`      | `oklch(0.44 / 0.58)`      | `oklch(0.68 / 0.7)`   | Notecard, tag, and hero stamp border                     |
+| `card-edge`      | `oklch(0.44 / 0.58)`      | `oklch(0.68 / 0.7)`   | Notecard and tag border                                  |
 | `desk`           | `oklch(0.10)`             | `oklch(0.90)`         | Top of the page background gradient                      |
 | `sheet-shadow`   | 1px highlight, soft shade | none                  | Sheet elevation                                          |
 | `shadow-ink`     | `black`                   | `transparent`         | Nav bar shadows                                          |
@@ -39,12 +39,12 @@ Only the colour tokens above that are needed as Tailwind utilities are registere
 
 Four families, loaded from Google Fonts in `index.html` with only the weights in use:
 
-| Role    | Family              | Weight   | Token / utility | Used for                                                        |
-| ------- | ------------------- | -------- | --------------- | --------------------------------------------------------------- |
-| Body    | Inter               | 400, 500 | `font-sans`     | Paragraphs, labels, buttons, navigation                         |
-| Display | Architects Daughter | 400      | `font-arch`     | `h1` to `h4`, card titles, figures, education values, logo text |
-| Scrawl  | Kalam               | 400      | `font-scrawl`   | Role line, dates, skill tags                                    |
-| Hand    | Caveat              | 500      | `font-hand`     | Eyebrows, indices, annotations, hero stamp                      |
+| Role    | Family              | Weight   | Token / utility | Used for                                               |
+| ------- | ------------------- | -------- | --------------- | ------------------------------------------------------ |
+| Body    | Inter               | 400, 500 | `font-sans`     | Paragraphs, labels, buttons, navigation                |
+| Display | Architects Daughter | 400      | `font-arch`     | `h1` to `h4`, card titles, education values, logo text |
+| Scrawl  | Kalam               | 400      | `font-scrawl`   | Role line, dates, skill tags                           |
+| Hand    | Caveat              | 500      | `font-hand`     | Annotations, About note labels                         |
 
 Scale:
 
@@ -56,7 +56,7 @@ Scale:
 | Subtitle / role           | 1.25rem, 1.5rem from `md`                                 |
 | Body                      | 1rem, line height 1.625                                   |
 | Secondary body, captions  | 0.875rem                                                  |
-| Annotations, indices      | 1.125rem (Caveat runs small, so this reads like 0.875rem) |
+| Annotations               | 1.125rem (Caveat runs small, so this reads like 0.875rem) |
 | Labels                    | 0.75rem uppercase                                         |
 | Mobile nav labels         | 11px                                                      |
 
@@ -75,14 +75,14 @@ Type steps at breakpoints; no size scales with the viewport width.
 
 Tailwind defaults. What changes at each:
 
-| Breakpoint | Width  | Changes                                                                                                                                                                                                      |
-| ---------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| base       | 0      | Single column; bottom nav; hero figures in a 2 by 2 ruled grid; margin line hidden                                                                                                                           |
-| `sm`       | 640px  | Margin line shown at 28px; focus areas in 2 columns; contact cards in 3 columns; card headers put dates on the right                                                                                         |
-| `md`       | 768px  | Top nav links shown, bottom nav hidden; margin line at 56px; figures in 4 columns; About in 2 columns (0.85fr / 1.15fr); projects in 2 columns, an odd last card spans both; skill rows split label and tags |
-| `lg`       | 1024px | Larger sheet padding; largest hero name                                                                                                                                                                      |
+| Breakpoint | Width  | Changes                                                                                                                                                                                |
+| ---------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| base       | 0      | Single column; bottom nav; margin line hidden                                                                                                                                          |
+| `sm`       | 640px  | Margin line shown at 28px; focus areas in 2 columns; contact cards in 3 columns; card headers put dates on the right                                                                   |
+| `md`       | 768px  | Top nav links shown, bottom nav hidden; margin line at 56px; About in 2 columns (0.85fr / 1.15fr); projects in 2 columns, an odd last card spans both; skill rows split label and tags |
+| `lg`       | 1024px | Larger sheet padding; largest hero name                                                                                                                                                |
 
-Checked with screenshots at 320, 390, 768, and 1280px in both themes: no horizontal scroll and no clipped text.
+Checked on 27 December 2026 in headless Chrome at 320, 390, 768, and 1280px in both themes, with every highlights list open: no horizontal scroll and no clipped text.
 
 ## Components
 
@@ -91,7 +91,7 @@ Primitives in `src/components/notebook` (content-free, props only):
 | Component        | Purpose                                                      | Variants and states                                                                             |
 | ---------------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | `PaperSheet`     | Section wrapper with ruled lines and margin                  | `default` / `alt` background; `withMargin` on or off                                            |
-| `SectionHeading` | Eyebrow, `h2` with pencil underline, annotation              | Annotation optional                                                                             |
+| `SectionHeading` | `h2` with pencil underline, annotation                       | Annotation optional                                                                             |
 | `ButtonLink`     | Call to action; always an anchor                             | `filled`, `outline`; hover, pressed, focus                                                      |
 | `Highlights`     | Summary, then its points behind a "Show n highlights" button | Collapsed or expanded via `aria-expanded`, `aria-controls`; the list is `hidden` when collapsed |
 | `ContactCard`    | Bordered link with label, value, arrow icon                  | Hover darkens border and arrow                                                                  |
@@ -106,8 +106,6 @@ Section level patterns in `styles.css`:
 
 - `.notecard`: framed box for projects, experience, and education. The only card style; cards are never nested.
 - `.tag`: rounded pill for skill items, in Kalam.
-- `.hero-stamp`: bordered label rotated -1.4deg, the single tilted element on the page.
-- `.hero-proof`: ruled `<dl>` of the four `proofPoints` figures.
 - `.field-strip`, `.skill-row`, `.education-row`: rows separated by rules instead of boxes.
 
 States in use:
@@ -142,7 +140,6 @@ Lucide React only, at 1.5 stroke (2 for the current item in the mobile nav). Luc
 - Section names match across nav, headings, and anchors: About, Experience (short label "Work"), Projects ("Selected Projects" as heading), Skills, Education, Contact ("Get in touch" as heading).
 - Calls to action name the destination: "See projects", "Get in touch", "Resume". Disclosures name their content and count: "Show 5 highlights", "Hide highlights".
 - Annotations are short first-person margin notes, not marketing copy.
-- Hero figures should come from the experience and project text in `src/data`; do not add numbers that are not stated there. Current mismatches are listed in [ARCHITECTURE.md](ARCHITECTURE.md#known-gaps).
 
 ## Decisions
 

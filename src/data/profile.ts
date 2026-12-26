@@ -18,12 +18,6 @@ export const profile: Profile = {
 		"Data-heavy workflows",
 		"Creative tooling",
 	],
-	proofPoints: [
-		{ value: "599", label: "Vitest tests in ERP CI" },
-		{ value: "127K+", label: "legacy rows migrated" },
-		{ value: "12", label: "MRI architectures benchmarked" },
-		{ value: "60+", label: "daily production users" },
-	],
 	contacts: [
 		{
 			label: "Email",
@@ -46,8 +40,8 @@ export const profile: Profile = {
 export const about: About = {
 	paragraphs: [
 		"I'm a Computer Science student at VIT Vellore working across full-stack engineering, AI systems, and computer vision, with recent work spanning an ERP rebuild, OCR/document pipelines, and medical imaging.",
-		"On the software side, I have shipped Next.js, TypeScript, Prisma, PostgreSQL, Fastify, FastAPI, Docker, and REST API systems used in production workflows.",
-		"On the AI side, I have worked with YOLOv8, MobileNetV3, TensorFlow Lite, ONNX Runtime, LLM pipelines, EasyOCR, PyMuPDF, and deep learning benchmarks for MRI analysis.",
+		"On the software side, I migrated a dealership's ERP to Next.js, TypeScript, and PostgreSQL on Vercel and Supabase, and co-developed a FastAPI and React viewer for brain MRI analysis.",
+		"On the AI side, I have worked with YOLOv8, MobileNetV3, TensorFlow Lite, LangGraph, FAISS, Amazon Bedrock, PyMuPDF, and SegResNet.",
 		"I still care about creative tools - Figma, Blender, Adobe apps, video, and music - because they make interfaces and outputs feel considered, not just functional.",
 	],
 	notes: [

@@ -1,12 +1,10 @@
 import { about } from "@/data";
 import { PaperSheet, SectionHeading } from "@/components/notebook";
-import { pageEyebrow } from "@/site/navigation";
 
 export function About() {
 	return (
 		<PaperSheet id="about" variant="alt">
 			<SectionHeading
-				eyebrow={pageEyebrow("about")}
 				title="About"
 				annotation="What I work on and how I go about it."
 			/>

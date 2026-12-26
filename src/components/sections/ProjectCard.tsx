@@ -5,18 +5,15 @@ import { newTabLinkProps } from "@/lib/links";
 
 type Props = {
 	project: Project;
-	/** Handwritten index label, for example "case 01". */
-	label: string;
 	/** h4 when the card sits under a sub-heading inside the section. */
 	headingLevel?: "h3" | "h4";
 };
 
-export function ProjectCard({ project, label, headingLevel = "h3" }: Props) {
+export function ProjectCard({ project, headingLevel = "h3" }: Props) {
 	const Heading = headingLevel;
 	return (
 		<article className="project-card notecard flex h-full flex-col">
-			<span className="project-index">{label}</span>
-			<Heading className="font-arch mt-1 text-2xl leading-tight">
+			<Heading className="font-arch text-2xl leading-tight">
 				<a
 					href={project.github}
 					{...newTabLinkProps(project.github)}

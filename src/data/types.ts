@@ -10,12 +10,6 @@ export interface Project extends Highlighted {
 	github: string;
 }
 
-/** A headline figure shown in the hero. */
-export interface ProofPoint {
-	value: string;
-	label: string;
-}
-
 export interface ContactLink {
 	label: string;
 	value: string;
@@ -28,7 +22,6 @@ export interface Profile {
 	tagline: string;
 	resumeUrl: string;
 	focusAreas: string[];
-	proofPoints: ProofPoint[];
 	contacts: ContactLink[];
 }
 
